@@ -90,6 +90,8 @@ The heart of the community. These **open-source 3D tools** offer full customizat
 - **[LuxCoreRender](https://github.com/LuxCoreRender/LuxCore)** [![GitHub stars](https://img.shields.io/github/stars/LuxCoreRender/LuxCore?style=social&color=white)](https://github.com/LuxCoreRender/LuxCore/stargazers) 💡 — High-performance physically based renderer.
 - **[Wings 3D](https://github.com/dgud/wings)** [![GitHub stars](https://img.shields.io/github/stars/dgud/wings?style=social&color=white)](https://github.com/dgud/wings/stargazers) 🕊️  
   Lightweight polygon modeler with advanced subdivision tools.
+- **[CADground](https://github.com/flatlogic/cadground)** [![GitHub stars](https://img.shields.io/github/stars/flatlogic/cadground?style=social&color=white)](https://github.com/flatlogic/cadground/stargazers)  
+  3D agent harness for inspecting real-world scans, taking measurements and reconstructing editable CAD, with STEP, STL and GLB export.
 
 ---
 
